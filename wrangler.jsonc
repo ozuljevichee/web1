@@ -1,0 +1,17 @@
+{
+  "name": "base-de-datos-moderna",
+  "compatibility_date": "2026-07-31",
+  "main": "worker/index.ts",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "qaaq-db",
+      "database_id": "70946d0f-78b1-4902-876b-b1d337452786"
+    }
+  ]
+}
